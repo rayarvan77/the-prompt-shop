@@ -1,8 +1,8 @@
 # The Prompt Shop — No. 42
 
-![make.fun](https://make.fun/badge/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b.svg)
-![submissions](https://make.fun/badge/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b/submissions.svg)
-![score](https://make.fun/badge/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b/score.svg)
+[![make.fun](https://make.fun/badge/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b.svg)](https://make.fun/bounty/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b)
+[![rank](https://make.fun/badge/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b/rayarvan77/the-prompt-shop/rank.svg)](https://make.fun/bounty/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b/leaderboard)
+[![reward](https://make.fun/badge/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b/rayarvan77/the-prompt-shop/reward.svg)](https://make.fun/bounty/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b)
 
 An entry for [Draw Your AI's Shopfront](https://make.fun/bounty/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b)
 on [make.fun](https://make.fun): one AI-owned shop on a public street,
